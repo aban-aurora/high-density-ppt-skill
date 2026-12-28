@@ -1,4 +1,4 @@
-# high-density-ppt · 高密度去 AI 味原生可编辑 PPT 技能包
+# high-density-ppt-skill · 高密度去 AI 味原生可编辑 PPT 技能包
 
 > 丢进一份 Word / PDF / 零散工作要点，只回 **1 轮极简选择题**（或直接回“按推荐来”），AI 全自动完成口径核对、36 套异构骨架排版、DOM 防重叠/防溢字/防空框质检，并 **1:1 导出 PowerPoint / WPS 双击可改字的原生 `.pptx`**。
 

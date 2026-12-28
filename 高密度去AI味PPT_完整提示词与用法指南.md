@@ -1,7 +1,8 @@
 # 高密度去 AI 味工作汇报 PPT · 完整提示词与使用指南
 
 > 适用对象：写工作总结、年度复盘、政务/商务汇报，受够了 AI 默认做出的“满屏方框套娃、模板同质化、字小留白多、导出后不能改字” PPT 的所有人。  
-> 适用平台：**零门槛全平台通用**——既可以直接把完整提示词复制给网页版 **豆包 / Kimi / DeepSeek / ChatGPT / Claude**，也可以把配套 `high-density-ppt` Skill 文件夹交给 **豆包工作 / WorkBuddy / Cursor / Trae / Claude Code / Codex / Antigravity** 自动直出 **1:1 原生可编辑 `.pptx`**。
+> 适用平台：**零门槛全平台通用**——既可以直接把完整提示词复制给网页版 **豆包 / Kimi / DeepSeek / ChatGPT / Claude**，也可以把配套 `high-density-ppt` Skill 文件夹交给 **豆包工作 / WorkBuddy / Cursor / Trae / Claude Code / Codex / Antigravity** 自动直出 **1:1 原生可编辑 `.pptx`**。  
+> 开源仓库地址：https://github.com/aban-aurora/high-density-ppt-skill
 
 ---
 
@@ -16,7 +17,7 @@
 
 ## 二、方式 A：30 秒安装 Skill（不需要懂代码，也不用敲命令）
 
-1. **下载并解压**本项目的 `high-density-ppt` 文件夹（或下载 GitHub 仓库的 ZIP 包解压）：
+1. **下载并解压**开源仓库（https://github.com/aban-aurora/high-density-ppt-skill → 点击右上角绿色 `Code` → `Download ZIP` 并解压，重命名或直接保留文件夹）：
    - **豆包工作 / WorkBuddy / 扣子空间**：在“技能 / Skills”里导入压缩包，或把 `high-density-ppt` 文件夹直接拖进当前工作区。
    - **Claude Code / Codex / Antigravity**：把 `high-density-ppt` 放入 `~/.agents/skills/`（Windows 路径：`C:\Users\<你的用户名>\.agents\skills\`）。
    - **Cursor / Trae**：放到当前项目目录的 `.agents/skills/` 或 `.cursor/skills/` 下。
